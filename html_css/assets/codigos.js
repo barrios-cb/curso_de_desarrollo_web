@@ -1,1 +1,1 @@
-console.log("Hola, aprendiendo a invocar js desde html");
+console.log("Hola aprendiendo a invocar codigo javascript desde html");

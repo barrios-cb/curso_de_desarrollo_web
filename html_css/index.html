@@ -3,9 +3,177 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aprendiendo Desarrollo Web desde cero</title>
+    <title>HTML desde cero</title>
+    <!-- Titulo entre 55 a 65 letras -->
+    <meta
+      name="description"
+      content="HTML desde cero con el Profesor John Mircha"
+    />
+    <!-- máximo 165 caracteres -->
+    <meta name="keywords" content="HTML, CSS, JS, JavaScript" />
+    <link rel="stylesheet" href="./assets/estilos.css"> <!-- href = hiper referencia -->
   </head>
   <body>
-    <h1>Aprendiendo Desarrollo Web desde cero</h1>
+    <p>Hola de nuevo Barrios</p>
+    <p>Aprendiendo sobre Diseño Web</p>
+    <hr>
+    <h1>Encabezado de nivel 1</h1>
+    <!-- h1 SOLO SE DEBE USAR UNA VEZ EN LA PÁGINA WEB -->
+    <h2>Encabezado de nivel 2</h2>
+    <h3>Encabezado de nivel 3</h3>
+    <h4>Encabezado de nivel 4</h4>
+    <h5>Encabezado de nivel 5</h5>
+    <h6>Encabezado de nivel 6</h6>
+    <hr>
+    <h2>Etiquetas de Texto Básicas</h2>
+    <p>Párrafo</p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta ea ipsam
+      reiciendis perferendis, eveniet porro cupiditate recusandae assumenda esse
+      rerum consequuntur quo at pariatur, asperiores dolorum illum non minus
+      placeat.
+    </p>
+    <hr>
+    <h2>Etiquetas de elementos semánticos</h2>
+    <p>
+      Palabras en: <b>Negrita</b>, <i>Cursiva</i>, <u>Subrayado</u>,
+      e=mc<sup>2</sup>, H<sub>2</sub>O,<small>Letras pequenias</small>
+    </p>
+    <h2>Etiquetas de texto</h2>
+    <p>
+      <strong>Este texto es importante semanticamente</strong>,
+      <em>este texto hace énfasis</em>, <blockquote>Yo sólo sé, que nada sé</blockquote><cite>Sócrates</cite>
+    </p>
+    <p><strong>Ejemplo de tiempo: </strong>El cumpleaños empieza a las <time datetime="2026-11-11T12:00">12:00</time></p>
+    <p><strong>El hr sirve para dividir secciones semanticamente</strong></p>
+    <hr>
+    <h2>Etiquetas de Formateos y Preformateos</h2>
+    <p>
+      <pre>
+        Tareas por hacer
+        - HTML 
+         - Terminar de grabar
+         - Publicar el video a YouTube
+        - CSS
+         - Terminar de grabar
+         - Publicar el video a YouTube
+      </pre>
+    </p>
+    <p>
+      <code>Este texto está en formato de código</code>
+    </p>
+    <p>
+      <pre>
+        <code>
+          import React from "react";
+          import Title from "./Title";
+
+          function App {
+            return &lt;Title /&gt;
+          }
+        </code>
+      </pre>
+    </p>
+    <hr>
+    <h2>Etiquetas Semáticas Estructurales</h2>
+    <div>Es una etiqueta contenedora que no tiene semántica</div>
+    <header>header; cabecera de un sitio web o de una sección</header>
+    <main>main; Define la sección principal del documento, sólo puede existir una etiqueta main por documento</main>
+    <footer>footer; pie de página de un sitio web o de una sección</footer>
+    <nav>nav; representa una navegación</nav>
+    <article>article; Representa una sección autocontenido (que por sí sola se explica)</article>
+    <aside>aside; Representa un contenido complementario o secundario</aside>
+    <section>section; Representa una sección de contenido genérico</section>
+    <address>address; Representa una dirección</address>
+    <hr>
+    <h2>Etiquetas de Bloque VS etiquetas de Línea</h2>
+    <div style="background-color: yellow">La etiqueta de bloque por excelencia es div. Una etiqueta de bloque es aquella que genera saltos de línea con sus etiquetas hermanas</div>
+    <span style="background-color: skyblue">La etiqueta de linea por excelencia es span. Una etiqueta de línea solo ocupa el espacio necesario que tiene su contenido</span>
+    <hr>
+    <h2>Estilos CSS en HTML</h2>
+    <p>Los estilos se pueden aplicar de 3 maneras distintas. Se recomienda <mark>un archivo externo</mark> por una buena práctica.</p>
+    <hr>
+    <h2>Scripts en HTML</h2>
+    <p>Los scripts deben ir al final y antes de body</p>
+    <hr>
+    <h2>Imagenes</h2>
+    <img src="./img/foto_de_presentacion_2025_v1.jpg" alt="foto de la banda super xpresion perez">
+    <hr>
+    <h2>SVG</h2>
+    <p>Vectores; no pierden la calidad sin importar el tamanio</p>
+    <svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M5 7H19C19.5523 7 20 7.44771 20 8V16C20 16.5523 19.5523 17 19 17H5C4.44772 17 4 16.5523 4 16V8C4 7.44772 4.44772 7 5 7ZM2 8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V16C22 17.6569 20.6569 19 19 19H5C3.34315 19 2 17.6569 2 16V8ZM10 9L14 12L10 15V9Z"
+    fill="currentColor"
+  />
+</svg>
+<img src="./img/heart-shine-svgrepo-com.svg" alt="corazon svg">
+<hr>
+<h2>Figuras</h2>
+<p>Es una etiqueta semantica porque representa un contenido que por si solo se explica y generalmente es una imagen y permite poner una leyenda con figcaption (opcional)</p>
+<figure>
+  <img src="./img/foto_de_presentacion_2025_v1.jpg" alt="foto de la banda super xpresion perez" title="Banda Super Xpresion Perez">
+  <figcaption>Banda Super Xpresion Perez 2025</figcaption>
+</figure>
+<hr>
+<h2>Listas Ordenadas</h2>
+<h3>Estaciones del año</h3>
+<ol>
+  <li>Privamera</li>
+  <li>Verano</li>
+  <li>Otoño</li>
+  <li>Invierno</li>
+</ol>
+<p>listas con numeracion desde el 3</p>
+<ol start="3">
+  <li>Privamera</li>
+  <li>Verano</li>
+  <li>Otoño</li>
+  <li>Invierno</li>
+</ol>
+<p>Orden inverso</p>
+<ol reversed>
+  <li>Privamera</li>
+  <li>Verano</li>
+  <li>Otoño</li>
+  <li>Invierno</li>
+</ol>
+<ol type="A">
+  <li>Privamera</li>
+  <li>Verano</li>
+  <li>Otoño</li>
+  <li>Invierno</li>
+</ol>
+<hr>
+<h2>Listas Desordenadas</h2>
+<ul type="circle">
+  <li>Diseño para sublimar en una vaso</li>
+  <li>Diseñar una fotografía</li>
+  <li>Aprender html, css, js</li>
+  <li>Ver los proyectos de Crimi</li>
+</ul>
+<hr>
+<h2>Listas de definición</h2>
+<p>Son utilizadas para una glosario de terminos</p>
+<dl>
+  <dt>HTML</dt>
+  <dd>Es un lenguaje de marcado que define el contenido de la web</dd>
+  <dt>CSS</dt>
+  <dd>Es una lenguaje de definición que da estilos al código HTML</dd>
+  <dt>JavaScript</dt>
+  <dd>Es el lenguaje de la web</dd>
+</dl>
+    <script>
+      console.log("Hola, estamos aprendiendo HTML");
+    </script>
+    <script src="./assets/codigos.js"></script>
   </body>
 </html>
