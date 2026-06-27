@@ -15,17 +15,32 @@
   </head>
   <body>
     <p>Hola de nuevo Barrios</p>
-    <p>Aprendiendo sobre Diseño Web</p>
+    <p id="inicio">Aprendiendo sobre Diseño Web</p>
+    <h3>Temario del Curso</h3>
+    <ul>
+      <li><a href="index.html#encabezados">Encabezados</a></li>
+      <li><a href="index.html#textos-basicos">Textos Básicos</a></li>
+      <li><a href="index.html#textos-semanticos">Textos Semánticos</a></li>
+      <li><a href="index.html#etiquetas-textos">Etiquetas de Texto</a></li>
+      <li><a href="index.html#etiquetas-semanticas">Etiquetas semánticas</a></li>
+      <li><a href="index.html#figuras">Figuras</a></li>
+      <li><a href="index.html#listas-ordenadas">Listas Ordenadas</a></li>
+      <li><a href="index.html#listas-desordenadas">Listas Desordenadas</a></li>
+      <li><a href="index.html#listas-definicion">Listas de Definición</a></li>
+      <li><a href="index.html#tablas">Tablas</a></li>
+      <li><a href="index.html#enlaces">Enlaces</a></li>
+    </ul>
     <hr>
     <h1>Encabezado de nivel 1</h1>
     <!-- h1 SOLO SE DEBE USAR UNA VEZ EN LA PÁGINA WEB -->
-    <h2>Encabezado de nivel 2</h2>
+    <h2 id="encabezados">Encabezado de nivel 2</h2>
     <h3>Encabezado de nivel 3</h3>
     <h4>Encabezado de nivel 4</h4>
     <h5>Encabezado de nivel 5</h5>
     <h6>Encabezado de nivel 6</h6>
+    <a href="index.html#inicio">👆</a>
     <hr>
-    <h2>Etiquetas de Texto Básicas</h2>
+    <h2 id="textos-basicos">Etiquetas de Texto Básicas</h2>
     <p>Párrafo</p>
     <p>
       Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta ea ipsam
@@ -33,19 +48,23 @@
       rerum consequuntur quo at pariatur, asperiores dolorum illum non minus
       placeat.
     </p>
+    <a href="index.html#inicio">👆</a>
     <hr>
-    <h2>Etiquetas de elementos semánticos</h2>
+    <h2 id="textos-semanticos">Etiquetas de elementos semánticos</h2>
     <p>
       Palabras en: <b>Negrita</b>, <i>Cursiva</i>, <u>Subrayado</u>,
       e=mc<sup>2</sup>, H<sub>2</sub>O,<small>Letras pequenias</small>
     </p>
-    <h2>Etiquetas de texto</h2>
+    <a href="index.html#inicio">👆</a>
+    <hr>
+    <h2 id="etiquetas-textos">Etiquetas de texto</h2>
     <p>
       <strong>Este texto es importante semanticamente</strong>,
       <em>este texto hace énfasis</em>, <blockquote>Yo sólo sé, que nada sé</blockquote><cite>Sócrates</cite>
     </p>
     <p><strong>Ejemplo de tiempo: </strong>El cumpleaños empieza a las <time datetime="2026-11-11T12:00">12:00</time></p>
     <p><strong>El hr sirve para dividir secciones semanticamente</strong></p>
+    <a href="index.html#inicio">👆</a>
     <hr>
     <h2>Etiquetas de Formateos y Preformateos</h2>
     <p>
@@ -74,8 +93,9 @@
         </code>
       </pre>
     </p>
+    <a href="index.html#inicio">👆</a>
     <hr>
-    <h2>Etiquetas Semáticas Estructurales</h2>
+    <h2 id="etiquetas-semanticas">Etiquetas Semáticas Estructurales</h2>
     <div>Es una etiqueta contenedora que no tiene semántica</div>
     <header>header; cabecera de un sitio web o de una sección</header>
     <main>main; Define la sección principal del documento, sólo puede existir una etiqueta main por documento</main>
@@ -85,19 +105,24 @@
     <aside>aside; Representa un contenido complementario o secundario</aside>
     <section>section; Representa una sección de contenido genérico</section>
     <address>address; Representa una dirección</address>
+    <a href="index.html#inicio">👆</a>
     <hr>
     <h2>Etiquetas de Bloque VS etiquetas de Línea</h2>
     <div style="background-color: yellow">La etiqueta de bloque por excelencia es div. Una etiqueta de bloque es aquella que genera saltos de línea con sus etiquetas hermanas</div>
     <span style="background-color: skyblue">La etiqueta de linea por excelencia es span. Una etiqueta de línea solo ocupa el espacio necesario que tiene su contenido</span>
+    <a href="index.html#inicio">👆</a>
     <hr>
     <h2>Estilos CSS en HTML</h2>
     <p>Los estilos se pueden aplicar de 3 maneras distintas. Se recomienda <mark>un archivo externo</mark> por una buena práctica.</p>
+    <a href="index.html#inicio">👆</a>
     <hr>
     <h2>Scripts en HTML</h2>
     <p>Los scripts deben ir al final y antes de body</p>
+    <a href="index.html#inicio">👆</a>
     <hr>
     <h2>Imagenes</h2>
     <img src="./img/foto_de_presentacion_2025_v1.jpg" alt="foto de la banda super xpresion perez">
+    <a href="index.html#inicio">👆</a>
     <hr>
     <h2>SVG</h2>
     <p>Vectores; no pierden la calidad sin importar el tamanio</p>
@@ -116,15 +141,17 @@
   />
 </svg>
 <img src="./img/heart-shine-svgrepo-com.svg" alt="corazon svg">
+<a href="index.html#inicio">👆</a>
 <hr>
-<h2>Figuras</h2>
+<h2 id="figuras">Figuras</h2>
 <p>Es una etiqueta semantica porque representa un contenido que por si solo se explica y generalmente es una imagen y permite poner una leyenda con figcaption (opcional)</p>
 <figure>
   <img src="./img/foto_de_presentacion_2025_v1.jpg" alt="foto de la banda super xpresion perez" title="Banda Super Xpresion Perez">
   <figcaption>Banda Super Xpresion Perez 2025</figcaption>
 </figure>
+<a href="index.html#inicio">👆</a>
 <hr>
-<h2>Listas Ordenadas</h2>
+<h2 id="listas-ordenadas">Listas Ordenadas</h2>
 <h3>Estaciones del año</h3>
 <ol>
   <li>Privamera</li>
@@ -152,8 +179,9 @@
   <li>Otoño</li>
   <li>Invierno</li>
 </ol>
+<a href="index.html#inicio">👆</a>
 <hr>
-<h2>Listas Desordenadas</h2>
+<h2 id="listas-desordenadas">Listas Desordenadas</h2>
 <ul type="circle">
   <li>Diseño para sublimar en una vaso</li>
   <li>Diseñar una fotografía</li>
@@ -161,7 +189,7 @@
   <li>Ver los proyectos de Crimi</li>
 </ul>
 <hr>
-<h2>Listas de definición</h2>
+<h2 id="listas-defincion">Listas de definición</h2>
 <p>Son utilizadas para una glosario de terminos</p>
 <dl>
   <dt>HTML</dt>
@@ -171,8 +199,9 @@
   <dt>JavaScript</dt>
   <dd>Es el lenguaje de la web</dd>
 </dl>
+<a href="index.html#inicio">👆</a>
 <hr>
-<h2>Tablas</h2>
+<h2 id="tablas">Tablas</h2>
 <table>
   <tr>
     <td>Nombre</td>
@@ -230,13 +259,18 @@
     </tr>
   </tfoot>
 </table>
+<a href="index.html#inicio">👆</a>
 <hr>
-<h2>Enlaces</h2>
+<h2 id="enlaces">Enlaces</h2>
 <a href="./hola.html">Hacia la pagina Hola</a><br>
 <a href="https://jonmircha.com" target="_blank" rel="nofollow">Visita mi sitio web jonmircha.com</a><br>
 <a href="https://jonmircha.com"><img src="../media/periodic_table_of_the_elements.webp" alt="Tabla de los elementos html">
 </a>
-    <script>
+<a href="mailto:reycrisbf@gmail.com">Enlace a correo electronico</a>
+<br><a href="tel:59174009248">Enlace a telefono</a><br>
+<a href="https://api.whatsapp.com/send?phone=59174009248&&text=Hola">WhatsApp</a><br>
+<a href="index.html#inicio">👆</a><br>
+<script>
       console.log("Hola, estamos aprendiendo HTML");
     </script>
     <script src="./assets/codigos.js"></script>

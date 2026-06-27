@@ -17,3 +17,11 @@ La identación es muy importante para ordenar el código.
 Permite documentar el proyecto, permite describir cierta parte del código.
 
 **La semántica depende de las necesidades del contenido, dependiendo el tipo de contenido**
+
+La animación de scroll hacer en la hoja de estilos y poner la instrucción: 
+```
+html {
+  scroll-behavior: smooth;
+}
+```
+4:24:00 Enlaces Interactivos
