@@ -24,4 +24,9 @@ html {
   scroll-behavior: smooth;
 }
 ```
-4:24:00 Enlaces Interactivos
+El atributo preload, carga justo cuando entras a la página para poder reproducir sin lentearse. Se puede usar en la etiqueta audio y video.
+## Iframes
+Si es posible hay que evitarlo.
+Para hacer cargar de información externa, una mejor opción es hacerlo con programación javascript a través de peticiones via ajax
+Tiene dos tag de apertura y cierre.
+6:00:00

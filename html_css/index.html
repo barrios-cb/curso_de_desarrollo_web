@@ -29,6 +29,10 @@
       <li><a href="index.html#listas-definicion">Listas de Definición</a></li>
       <li><a href="index.html#tablas">Tablas</a></li>
       <li><a href="index.html#enlaces">Enlaces</a></li>
+      <li><a href="index.html#elementos-interactivos">Enlaces Interactivos</a></li>
+      <li><a href="index.html#audio-video">Enlaces Interactivos</a></li>
+      <li><a href="index.html#iframes">Iframes</a></li>
+      <li><a href="index.html#formularios">Elementos de formularios</a></li>
     </ul>
     <hr>
     <h1>Encabezado de nivel 1</h1>
@@ -189,7 +193,7 @@
   <li>Ver los proyectos de Crimi</li>
 </ul>
 <hr>
-<h2 id="listas-defincion">Listas de definición</h2>
+<h2 id="listas-definicion">Listas de definición</h2>
 <p>Son utilizadas para una glosario de terminos</p>
 <dl>
   <dt>HTML</dt>
@@ -270,6 +274,114 @@
 <br><a href="tel:59174009248">Enlace a telefono</a><br>
 <a href="https://api.whatsapp.com/send?phone=59174009248&&text=Hola">WhatsApp</a><br>
 <a href="index.html#inicio">👆</a><br>
+<hr>
+<h2 id="elementos-interactivos">Elementos Interactivos</h2>
+<p>Hay muchos elementos interactivos entre ellos están: </p>
+<ul>
+  <li>Botones</li>
+  <li>Details; se muestra como acordeón, al hacer clic se expande y muestra más información.</li>
+  <li>Modal; una ventana modal muestra información por encima de la página sin salir. Se realiza con elemento dialog</li>
+</ul>
+<button onclick="alert('Hola Cristian Barrios')">Este es un botón</button>
+<details>
+  <summary>Título del Acordeón</summary>
+  <article>
+    <h3>Contenido del Acordeón</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+  </article>
+</details>
+<details open> <!-- Cuenta con el atributo booleano open -->
+  <summary>Título del 2do Acordeón</summary>
+  <article>
+    <h3>2do Artículo</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni esse aut atque aliquam dolores saepe rerum fugit assumenda, libero ea dicta sed enim ipsum tenetur id recusandae consequatur nisi sunt? Deserunt similique voluptas id quo. Sint recusandae reiciendis cumque vero ullam eaque totam ipsa assumenda perspiciatis nemo. Voluptates, harum optio.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni esse aut atque aliquam dolores saepe rerum fugit assumenda, libero ea dicta sed enim ipsum tenetur id recusandae consequatur nisi sunt? Deserunt similique voluptas id quo. Sint recusandae reiciendis cumque vero ullam eaque totam ipsa assumenda perspiciatis nemo. Voluptates, harum optio.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni esse aut atque aliquam dolores saepe rerum fugit assumenda, libero ea dicta sed enim ipsum tenetur id recusandae consequatur nisi sunt? Deserunt similique voluptas id quo. Sint recusandae reiciendis cumque vero ullam eaque totam ipsa assumenda perspiciatis nemo. Voluptates, harum optio.</p>
+  </article>
+</details>
+<dialog open=""> <!-- Cuenta con el atributo booleano open -->
+  <h3>Este es una ventana modal con HTML</h3>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+</dialog>
+<br>
+<a href="index.html#inicio">👆</a><br>
+<hr>
+<h2 id="audio-video">Elementos de Audio y Video</h2>
+<p>Varios formatos están soportados en la web</p>
+<p>Para que la etiqueta audio se vea se agrega el atributo 'controls'</p>
+<h3>Cumbia Mix | Jamás y Prometí no enarmorarme.mp3</h3>
+<!-- <audio src="../media/cumbia_mix_jamas_y_prometi_no_enamorarme_sxp.mp3" controls autoplay muted preload=""></audio> -->
+<br><a href="index.html#inicio">👆</a><br>
+<h3>Dices que te vas a ir de los Capos</h3>
+<video src="../media/dices_que_te_vas_a_ir_muy_lejos_2026_v1.mp4" width="200px" controls preload="" autoplay poster="../media/foto_de_presentacion_2025_v1.jpg"></video>
+<br><a href="index.html#inicio">👆</a><br>
+<hr>
+<h2 id="iframes">Iframes</h2>
+<p>Se debe evitar si es posible. El elemento iframe (marco en línea) es una etiqueta HTML que permite incrustar otra página web o documento dentro de tu sitio actual. Funciona como una "ventana" que carga contenido de forma externa o independiente, muy usado para mostrar videos, mapas y formularios</p>
+<p><strong>Es una etiqueta en linea, puedes mostrar documentos pdf como Curriculum Vitae, </strong></p>
+<iframe src="./hola.html" frameborder="1"></iframe>
+<iframe src="../media/repertorio_b1_v1.pdf" frameborder="1"></iframe>
+<iframe src="https://jonmircha.com" frameborder="1" width="80%"></iframe>
+<h3>Iglesia de San Cristóbal</h3>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14883.811135781805!2d-67.17639684677125!3d-21.15427723403184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94000f97e4c56fd9%3A0x318dc5f50da54c04!2sIglesia%20San%20Cristobal!5e0!3m2!1ses-419!2sbo!4v1784470783332!5m2!1ses-419!2sbo" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3>Super Xpresion Perez</h3>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/_KG58SLy84s?si=7EhArK0lD1I6KEn7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<br><a href="index.html#inicio">👆</a><br>
+<hr>
+<h2 id="formularios">Elementos de formulario</h2>
+<p>Input es una elemento en linea. Hay diferentes tipos de input</p>
+<label for="">Input de tipo texto: <input type="text" name="" id=""><br></label>
+<label for="">Input de tipo checkbox: <input type="checkbox" name="" id=""><br></label>
+<label for="">Input de tipo radio: <input type="radio" name="" id=""><br></label>
+<label for="">Input de tipo date: <input type="date" name="" id=""></label><br>
+<label for="">Input de tipo color: <input type="color" name="" id=""></label><br>
+<label for="">Input de tipo button: <input type="button" value="Hola"></label><br>
+<label for="">Input de tipo submit: <input type="submit" value="Tipo submit"></label><br>
+<label for="">Input de tipo reset: <input type="reset" value="Tipo reset"></label><br>
+<label for="">Input de tipo file: <input type="file" name="" id="" multiple></label>
+<label for="">Input de tipo oculto: <input type="hidden" name="idioma" value="es"></label> <pre>El elemento input type="hidden" sirve para incluir datos en un formulario web que son invisibles para el usuario, pero que se envían automáticamente al servidor cuando se envía el formulario. Se utiliza comúnmente para almacenar identificadores (como un ID de base de datos), tokens de seguridad o información de estado</pre><br>
+<label for="">Input de tipo email: <input type="email" name="" id=""></label><br>
+<label for="">Input de tipo number: <input type="number" name="" id=""></label><br>
+<label for="">Input de tipo telefono: <input type="tel" name="" id=""></label><br>
+<label for="">Input de tipo password: <input type="password" name="" id=""></label><br>
+<label for="">Input de tipo search: <input type="search" name="" id=""></label><br>
+<label for="">Elemento textarea: <textarea name="" id=""></textarea></label>
+<p>Elemento select: Trabaja con el elemento option. Permite seleccionar varios opciones con el atributo <strong>multiple</strong></p>
+<select name="" id="">
+  <option value="">HTML</option>
+  <option value="">CSS</option>
+  <option value="">JS</option>
+</select>
+<h3>Atributos para los inputs</h3>
+<dl>
+  <dt>placeholder</dt>
+  <dd>Sirve de ejemplo o referencia para llenar el input</dd>
+  <dt>readonly</dt>
+  <dd>Es un elemento de solo lectura, no permite modificar el texto</dd>
+  <dt>disabled</dt>
+  <dd>Inhabilita el input</dd>
+  <dt>form</dt>
+  <dd>Es un elemento de bloque, dentro los elementos de formulario, el action es hacia donde se va a enviar el formulario.</dd>
+  <dt>autocomplete</dt>
+  <dd>Sirve para autocompletar los inputs que se hayan llenado con anterioridad. Tiene dos valores on y off y <strong>funciona en los inputs y en el form</strong></dd>
+  <dt>pattern</dt>
+  <dd>Sirve para validar el formulario, es necesario saber expresiones regulares.</dd>
+</dl>
+<h3>Mi Formulario con GET</h3>
+<form action="https://jonmircha.com" method="GET">
+  <label for="usuario">Nombre de usuario: <input type="text" name="usuario" id="usuario" required pattern="^[A-Za-z]+$" title="El campo solo acepta letras"></label><br>
+  <label for="password">Contraseña: <input type="password" name="password" id="password" required></label><br>
+  <input type="submit" value="Enviar">
+</form>
+<h3>Mi Formulario con POST</h3>
+<form action="https://jonmircha.com" method="post" autocomplete="off">
+  <input type="text" name="usuario" id="usuario"><br>
+  <input type="password" name="password" id="password"><br>
+  <input type="submit" value="Enviar">
+</form>
+<br><a href="index.html#inicio">👆</a><br>
 <script>
       console.log("Hola, estamos aprendiendo HTML");
     </script>
